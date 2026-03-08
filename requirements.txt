@@ -1,0 +1,5 @@
+requests
+openai
+customtkinter
+python-dotenv
+feedparser

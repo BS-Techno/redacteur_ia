@@ -1,0 +1,4 @@
+# Fichiers sensibles
+.env
+__pycache__/
+*.pyc
